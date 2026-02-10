@@ -1,0 +1,16 @@
+<html>
+<head>
+<title> Web Development Class </title>
+</head>
+<body>
+<header>
+<h1> Welcomw to my site </h1>
+</header>
+<p> This is the class where I'm learninh the 'HTML' basics <br>
+<b> HTML </b> <i> seems </i>  to be <u> easy </u>
+</p>
+<footer>
+<p> Thank-You for the knowledge </p>
+</footer>
+</body>
+</html>
