@@ -1,0 +1,25 @@
+<html>
+<head>
+<title> My First Webpage </title>
+</head>
+<body bgcolor="lightblue">
+<marquee scrolldelay="10ms"><h1> Welcome To My Basic HTML Webpage </h1></marquee>
+<center><img src="C:\Users\Naresh\Downloads/About-Me-1.png" width="400px" height="300px"></center>
+<h2> My Academic Details </h2>
+<ol>
+<li> Name: Achal Ahir</li>
+<li> USN: CS25064 </li>
+<li> Student Of B-Tech </li>
+<li> In First Year/ Fresher </li>
+<li> Learning Computer Science </li>
+</ol>
+<h3> My Hobbies </h3>
+<ul>
+<li> Dancing </li>
+<li> Singing </li>
+<li> Cooking </li>
+<li> Reading Books </li>
+<li> Listening Music </li>
+</ul>
+</body>
+</html>
